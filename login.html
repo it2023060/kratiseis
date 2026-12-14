@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Σύνδεση – Κρατήσεις αιθουσών μελέτης</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <a class="skip" href="#kyrio">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="kefalida">
+    <div class="periektis kefalida-plegma">
+      <a class="logotypo" href="index.html">Κρατήσεις αιθουσών μελέτης</a>
+      <nav aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a href="index.html">Αναζήτηση</a></li>
+          <li><a href="kratiseis.html">Οι κρατήσεις μου</a></li>
+          <li id="account"></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kyrio" class="periektis">
+    <h1>Σύνδεση</h1>
+    <p class="ypotitlos">Συνδεθείτε στον λογαριασμό σας για να κάνετε ή να διαχειριστείτε κρατήσεις.</p>
+
+    <section class="panel" aria-label="Φόρμα σύνδεσης">
+      <form id="forma-login" novalidate>
+        <div class="pedio">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="pedio">
+          <label for="login-password">Κωδικός πρόσβασης</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+        </div>
+        <p id="minima-server" class="sfalma-pediou" role="alert"></p>
+        <button type="submit" class="koumpi">Σύνδεση</button>
+      </form>
+      <p>Δεν έχετε λογαριασμό; <a href="register.html">Εγγραφή</a></p>
+    </section>
+  </main>
+
+  <footer class="ypo">
+    <div class="periektis">
+      <p>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία της βιβλιοθήκης.</p>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

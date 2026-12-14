@@ -15,7 +15,8 @@
       <nav aria-label="Κύρια πλοήγηση">
         <ul>
           <li><a href="index.html">Αναζήτηση</a></li>
-          <li><a href="kratiseis.html">Οι κρατήσεις</a></li>
+          <li><a href="kratiseis.html">Οι κρατήσεις μου</a></li>
+          <li id="account"></li>
         </ul>
       </nav>
     </div>
@@ -32,16 +33,7 @@
 
     <section id="tmima-formas" class="panel" aria-label="Στοιχεία κράτησης">
       <form id="forma-kratisis" novalidate>
-        <div class="pedio">
-          <label for="onoma">Ονοματεπώνυμο</label>
-          <input type="text" id="onoma" name="name" autocomplete="name" maxlength="100" required aria-describedby="onoma-sfalma">
-          <p id="onoma-sfalma" class="sfalma-pediou"></p>
-        </div>
-        <div class="pedio">
-          <label for="email">Ιδρυματικό email</label>
-          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-sfalma">
-          <p id="email-sfalma" class="sfalma-pediou"></p>
-        </div>
+        <p id="katastasi-xristi"></p>
         <div class="pedio">
           <label for="skopos">Σκοπός</label>
           <select id="skopos" name="purpose">
@@ -51,14 +43,14 @@
           </select>
         </div>
         <p id="minima-server" class="sfalma-pediou" role="alert"></p>
-        <button type="submit" class="koumpi">Επιβεβαίωση κράτησης</button>
+        <button type="submit" id="koumpi-kratisis" class="koumpi">Επιβεβαίωση κράτησης</button>
       </form>
     </section>
 
     <section id="epivevaiosi" class="minima-epitixias" aria-labelledby="epivevaiosi-titlos" hidden>
       <h2 id="epivevaiosi-titlos" tabindex="-1">Η κράτηση ολοκληρώθηκε</h2>
       <p id="epivevaiosi-keimeno"></p>
-      <p><a href="index.html">Νέα αναζήτηση</a> · <a href="kratiseis.html">Οι κρατήσεις</a></p>
+      <p><a href="index.html">Νέα αναζήτηση</a> · <a href="kratiseis.html">Οι κρατήσεις μου</a></p>
     </section>
   </main>
 
@@ -68,6 +60,7 @@
     </div>
   </footer>
 
+  <script src="account.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

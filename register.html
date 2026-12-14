@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Εγγραφή – Κρατήσεις αιθουσών μελέτης</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <a class="skip" href="#kyrio">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="kefalida">
+    <div class="periektis kefalida-plegma">
+      <a class="logotypo" href="index.html">Κρατήσεις αιθουσών μελέτης</a>
+      <nav aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a href="index.html">Αναζήτηση</a></li>
+          <li><a href="kratiseis.html">Οι κρατήσεις μου</a></li>
+          <li id="account"></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kyrio" class="periektis">
+    <h1>Εγγραφή</h1>
+    <p class="ypotitlos">Δημιουργήστε λογαριασμό για να κάνετε κρατήσεις αιθουσών.</p>
+
+    <section class="panel" aria-label="Φόρμα εγγραφής">
+      <form id="forma-register" novalidate>
+        <div class="pedio">
+          <label for="reg-name">Ονοματεπώνυμο</label>
+          <input type="text" id="reg-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="pedio">
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="pedio">
+          <label for="reg-password">Κωδικός πρόσβασης (τουλάχιστον 8 χαρακτήρες)</label>
+          <input type="password" id="reg-password" name="password" autocomplete="new-password" minlength="8" required>
+        </div>
+        <p id="minima-server" class="sfalma-pediou" role="alert"></p>
+        <button type="submit" class="koumpi">Δημιουργία λογαριασμού</button>
+      </form>
+      <p>Έχετε ήδη λογαριασμό; <a href="login.html">Σύνδεση</a></p>
+    </section>
+  </main>
+
+  <footer class="ypo">
+    <div class="periektis">
+      <p>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία της βιβλιοθήκης.</p>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
